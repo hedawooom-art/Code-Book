@@ -2,7 +2,7 @@ A collection of C++ programs, OOP practicals, and mini-projects organized unit-w
 
 👨‍💻 Author
 
-Harsh Zade
+Om Hedawoo
 
 GitHub: @harshzade20-spec
 
